@@ -45,7 +45,7 @@ npm start
 The server will run at http://localhost:3000.
 
 ## Live API Endpoint
-`https://task-management-api-574p.onrender.com`
+`https://task-management-api-fch8.onrender.com/tasks`
 
 Run tests:
 
